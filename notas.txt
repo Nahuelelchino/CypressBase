@@ -1,0 +1,31 @@
+///
+Describe: suite test
+
+it es como un @test
+
+
+//Package.json
+
+Dentro de package.json podemos setear un runner (ejecutar desde la temrinal)
+para distintos browsers
+por ejemplo:
+"scripts": {
+    "cy:runChrome": "cypress run -b Chrome"
+    
+  }
+
+  ///
+  Filtros
+  Podemos agregar al final
+  ":" + condición
+  css/xpath:enabled,disabled,empty,visible
+
+
+
+
+  it('hay 14 cursos',()=>{
+cy.get('.sc-gOUBbZ > .sc-loYsQo > .sc-fEOKFM > :nth-child(3) > .sc-dJkDXt')
+}),
+
+Escribir en una zona
+.type('hola') 
